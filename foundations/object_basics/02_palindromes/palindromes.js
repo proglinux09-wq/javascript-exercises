@@ -2,7 +2,7 @@ const palindromes = function (World) {
 
 
     function isAlphaNumeric(char) {
-        return /[a-z0-9A-Z]/.test(char);
+        return /[0-9A-Z]/.test(char);
     }
     let text = World.split("").filter(isAlphaNumeric).join("").toLowerCase();
     let reverseString = text.split("").reverse().join("");
